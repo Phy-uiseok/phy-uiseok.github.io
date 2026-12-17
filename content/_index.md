@@ -81,6 +81,9 @@ sections:
       filters:
         folders:
           - journal-club
+        kinds:
+          - section
+        tag: roundup
       order: desc
     design:
       view: date-title-summary
