@@ -1,10 +1,9 @@
 ---
 title: Journal Club
-summary: Paper recommendations and reading notes on spin/orbital dynamics, spin–orbit coupling, and first-principles methods.
+summary: Weekly paper roundups and reading notes on condensed matter, spin/orbital dynamics, and open quantum systems.
 view: card
 cascade:
   - type: blog
 ---
 
-Each post is a Markdown file in the content/journal-club folder of this site's GitHub repository.
-Use the **Edit this page** link on a post to revise it directly on GitHub.
+Weekly roundups of recent papers, with detailed notes on selected ones.
