@@ -32,6 +32,9 @@ links:
   - icon: academicons/google-scholar
     url: https://scholar.google.com/citations?user=4i7CzyEAAAAJ
     label: Google Scholar
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/uiseok-jeong-753ba1299
+    label: LinkedIn
 
 interests:
   - Real-time spin and orbital dynamics
