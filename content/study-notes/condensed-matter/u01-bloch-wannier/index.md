@@ -1,14 +1,21 @@
 ---
-title: "Bloch theorem, tight binding and Wannier functions"
+title: Bloch theorem, tight binding and Wannier functions
 date: 2026-12-17
-draft: true
+draft: false
 track: condensed-matter
 unit: 1
-summary: "From discrete translation symmetry to Bloch bands, their nearly-free-electron and tight-binding limits, and the gauge freedom that Wannier functions expose and maximal localization removes."
-tags: [Bloch theorem, nearly free electron, tight binding, graphene, Wannier functions, gauge freedom, MLWF]
+summary: From discrete translation symmetry to Bloch bands, their nearly-free-electron and tight-binding limits, and the gauge freedom that Wannier functions expose and maximal localization removes.
+tags:
+  - Bloch theorem
+  - nearly free electron
+  - tight binding
+  - graphene
+  - Wannier functions
+  - gauge freedom
+  - MLWF
 readings:
-  - "N. W. Ashcroft and N. D. Mermin, Solid State Physics (Holt, Rinehart and Winston, 1976), Ch. 8–10"
-  - "N. Marzari et al., Rev. Mod. Phys. 84, 1419 (2012), Sec. II"
+  - N. W. Ashcroft and N. D. Mermin, Solid State Physics (Holt, Rinehart and Winston, 1976), Ch. 8–10
+  - N. Marzari et al., Rev. Mod. Phys. 84, 1419 (2012), Sec. II
 ---
 
 ## 1. Bloch theorem
