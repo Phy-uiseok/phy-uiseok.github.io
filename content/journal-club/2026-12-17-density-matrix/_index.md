@@ -1,7 +1,7 @@
 ---
 title: "Density-Matrix & Open Systems Roundup — Week of Dec 17, 2026"
 date: 2026-12-17
-draft: &publish_hold true
+draft: &publish_hold false
 cascade:
   - draft: *publish_hold
 summary: "A quiet week for new open-system methods in solids; the standout is a nonequilibrium DMFT study of bias-driven correlated altermagnets, plus time-linear Green's functions for Lindbladian loss and gain."

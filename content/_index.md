@@ -72,16 +72,16 @@ sections:
 #     design:
 #       view: card
 
-#   - block: collection
-#     id: journal-club
-#     content:
-#       title: Journal Club
-#       subtitle: 'Paper recommendations and reading notes'
-#       count: 5
-#       filters:
-#         folders:
-#           - journal-club
-#       order: desc
-#     design:
-#       view: card
+  - block: collection
+    id: journal-club
+    content:
+      title: Journal Club
+      subtitle: 'Paper recommendations and reading notes'
+      count: 5
+      filters:
+        folders:
+          - journal-club
+      order: desc
+    design:
+      view: date-title-summary
 ---
