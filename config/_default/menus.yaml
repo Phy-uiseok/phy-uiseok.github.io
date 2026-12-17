@@ -1,0 +1,19 @@
+main:
+  - name: About
+    url: /
+    weight: 10
+  - name: Research
+    url: /#research
+    weight: 11
+  - name: Publications
+    url: /#papers
+    weight: 12
+  # - name: Talks   # 발표 정보를 채운 뒤 주석 해제
+  #   url: /#talks
+  #   weight: 13
+  - name: Journal Club
+    url: journal-club/
+    weight: 20
+  - name: CV
+    url: experience/
+    weight: 30

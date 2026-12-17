@@ -1,0 +1,69 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Uiseok Jeong
+  given: Uiseok
+  family: Jeong
+  alternate: '정의석'
+  pronunciation: ''
+  pronouns: ''
+postnominals: []
+role: Ph.D. Candidate in Physics
+bio: |
+  I am an integrated M.S.–Ph.D. student in the Department of Physics at UNIST,
+  working with Prof. Noejung Park. My research concerns spin and orbital dynamics
+  in magnetic systems from first principles, with particular emphasis on
+  gauge-invariant formulations of spin–orbit coupling, chiral spin selectivity,
+  and light-induced spin and orbital polarization. I develop and maintain a
+  Quantum ESPRESSO–based real-time TDDFT code for these problems.
+
+affiliations:
+  - name: Ulsan National Institute of Science and Technology (UNIST)
+    url: https://www.unist.ac.kr/
+
+# TODO: 이메일, Google Scholar, ORCID 주소를 채운 뒤 주석을 해제하세요.
+links:
+  # - icon: at-symbol
+  #   url: mailto:your-email@unist.ac.kr
+  #   label: E-mail
+  - icon: brands/github
+    url: https://github.com/Phy-uiseok
+  # - icon: academicons/google-scholar
+  #   url: https://scholar.google.com/citations?user=XXXX
+  # - icon: academicons/orcid
+  #   url: https://orcid.org/0000-0000-0000-0000
+
+interests:
+  - Spin and orbital dynamics in magnetic systems
+  - Gauge-invariant spin–orbit coupling
+  - Chiral spin selectivity
+  - Real-time TDDFT and nonequilibrium spin/orbital response
+  - Altermagnets and the inverse Faraday effect
+
+education:
+  - degree: Integrated M.S.–Ph.D. in Physics
+    institution: "UNIST (Advisor: Prof. Noejung Park)"
+    year: "2021 – present (expected Apr 2027)"
+    start: 2021-08-01
+    summary: |
+      Expected graduation: April 2027.
+  - degree: B.S. in Physics
+    institution: Pusan National University
+    year: "2015 – 2021"
+    start: 2015-03-01
+    end: 2021-02-28
+
+experience: []
+
+skills:
+  - name: Computational
+    items:
+      - label: Quantum ESPRESSO / rt-TDDFT development
+        level: 5
+      - label: Fortran 90, MPI/OpenMP on HPC clusters
+        level: 5
+      - label: Python (analysis & visualization)
+        level: 4
+
+awards: []
