@@ -8,9 +8,11 @@ permissions:
 
 # Run workflow when a `.bib` file is added or updated in the `data/` folder
 on:
-  push:
-    branches: ['main']
-    paths: ['publications.bib']
+  # 자동 실행 비활성화: 논문 페이지는 content/publications/ 에서 직접 관리.
+  # 사용하려면 Settings > Actions > Workflow permissions 에서 쓰기 권한과 PR 생성 허용 후 아래 주석 해제.
+  # push:
+  #   branches: ['main']
+  #   paths: ['publications.bib']
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:

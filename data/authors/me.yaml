@@ -12,21 +12,22 @@ postnominals: []
 role: Ph.D. Candidate in Physics
 bio: |
   I am an integrated M.S.–Ph.D. student in the Department of Physics at UNIST,
-  working with Prof. Noejung Park. My research concerns spin and orbital dynamics
-  in magnetic systems from first principles, with particular emphasis on
-  gauge-invariant formulations of spin–orbit coupling, chiral spin selectivity,
-  and light-induced spin and orbital polarization. I develop and maintain a
-  Quantum ESPRESSO–based real-time TDDFT code for these problems.
+  working with Prof. Noejung Park. I study the real-time dynamics of physical
+  observables — spin, orbital angular momentum, and current — arising from
+  light–matter interactions in condensed matter. To this end, I develop and use
+  real-time time-dependent density functional theory (rt-TDDFT), a real-time
+  DFT–Lindblad master-equation solver, and real-time time-dependent tight-binding
+  (rt-TDTB) methods.
 
 affiliations:
   - name: Ulsan National Institute of Science and Technology (UNIST)
     url: https://www.unist.ac.kr/
 
-# TODO: 이메일, Google Scholar, ORCID 주소를 채운 뒤 주석을 해제하세요.
+# TODO: Google Scholar, ORCID 주소를 채운 뒤 주석을 해제하세요.
 links:
-  # - icon: at-symbol
-  #   url: mailto:your-email@unist.ac.kr
-  #   label: E-mail
+  - icon: at-symbol
+    url: mailto:uiseok95@unist.ac.kr
+    label: E-mail
   - icon: brands/github
     url: https://github.com/Phy-uiseok
   # - icon: academicons/google-scholar
@@ -35,11 +36,12 @@ links:
   #   url: https://orcid.org/0000-0000-0000-0000
 
 interests:
-  - Spin and orbital dynamics in magnetic systems
+  - Real-time spin and orbital dynamics
+  - Light–matter interaction
   - Gauge-invariant spin–orbit coupling
-  - Chiral spin selectivity
-  - Real-time TDDFT and nonequilibrium spin/orbital response
-  - Altermagnets and the inverse Faraday effect
+  - Chirality-induced spin selectivity
+  - Altermagnets
+  - rt-TDDFT and open-system (Lindblad) dynamics
 
 education:
   - degree: Integrated M.S.–Ph.D. in Physics
@@ -52,18 +54,50 @@ education:
     institution: Pusan National University
     year: "2015 – 2021"
     start: 2015-03-01
-    end: 2021-02-28
+    end: 2021-08-31
 
-experience: []
+experience:
+  - role: Visiting Student, Prof. Angel Rubio's group
+    org: Max Planck Institute for the Structure and Dynamics of Matter
+    start: 2024-07-01
+    end: 2024-09-30
+  - role: Visiting Student, Prof. Kazuhiro Yabana's group
+    org: University of Tsukuba
+    start: 2024-01-01
+    end: 2024-01-31
+  - role: Visiting Student, Prof. Binghai Yan's group
+    org: Weizmann Institute of Science
+    start: 2023-07-01
+    end: 2023-07-31
 
 skills:
-  - name: Computational
+  - name: Programming
     items:
-      - label: Quantum ESPRESSO / rt-TDDFT development
+      - label: Fortran
         level: 5
-      - label: Fortran 90, MPI/OpenMP on HPC clusters
+      - label: C
+        level: 3
+      - label: Python
+        level: 3
+  - name: Methods & Codes
+    items:
+      - label: Quantum ESPRESSO (source-level development)
         level: 5
-      - label: Python (analysis & visualization)
+      - label: rt-TDDFT (plane-wave, pseudopotential)
+        level: 5
+      - label: rt-TDTB (Fortran 90)
+        level: 5
+      - label: rt-1RDM Lindblad master-equation solver
         level: 4
 
-awards: []
+awards:
+  - title: Poster Award
+    awarder: Korean Physical Society Spring Meeting
+    date: "2026-04-01"
+    summary: "Gauge-dependent symmetry of time-dependent Hamiltonian: The significance of gauge-invariant formulation of spin–orbit coupling"
+    icon: hero/trophy
+  - title: Poster Award
+    awarder: 2nd International Symposium on Ab-initio Electron Dynamics Simulation
+    date: "2026-02-01"
+    summary: "Gauge-dependent symmetry of time-dependent Hamiltonian: The significance of gauge-invariant formulation of spin–orbit coupling"
+    icon: hero/trophy

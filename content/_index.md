@@ -44,8 +44,9 @@ sections:
         inverse Faraday and Edelstein responses of *d*-wave altermagnets, with emphasis on the
         orbital channel and on symmetry-imposed selection rules.
 
-        **Methods.** In-house real-time TDDFT built on Quantum ESPRESSO, parallelized with MPI/OpenMP
-        for HPC clusters.
+        **Methods.** Plane-wave real-time TDDFT built on Quantum ESPRESSO; a real-time one-body
+        reduced-density-matrix solver with Lindblad dissipation; and real-time time-dependent
+        tight-binding — all parallelized with MPI/OpenMP for HPC clusters.
     design:
       columns: '1'
 
