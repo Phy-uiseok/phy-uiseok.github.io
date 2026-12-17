@@ -1,0 +1,37 @@
+# Monochrome theme pack (black-based)
+hugoblox:
+  meta:
+    format: "hugoblox-theme@1"
+    name: "Mono"
+    vendor: "local"
+    version: "1.0.0"
+    license: "MIT"
+  type: "dual"
+  light:
+    colors:
+      primary: "neutral"
+      secondary: "zinc"
+      neutral: "neutral"
+    surfaces:
+      background: "#fafafa"
+      foreground: "#171717"
+      header:
+        background: "#ffffff"
+        foreground: "#0a0a0a"
+      footer:
+        background: "#fafafa"
+        foreground: "#525252"
+  dark:
+    colors:
+      primary: "neutral"
+      secondary: "zinc"
+      neutral: "neutral"
+    surfaces:
+      background: "#0a0a0a"
+      foreground: "#e5e5e5"
+      header:
+        background: "#0a0a0a"
+        foreground: "#fafafa"
+      footer:
+        background: "#0a0a0a"
+        foreground: "#737373"
