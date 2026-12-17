@@ -23,17 +23,15 @@ affiliations:
   - name: Ulsan National Institute of Science and Technology (UNIST)
     url: https://www.unist.ac.kr/
 
-# TODO: Google Scholar, ORCID 주소를 채운 뒤 주석을 해제하세요.
 links:
   - icon: at-symbol
     url: mailto:uiseok95@unist.ac.kr
     label: E-mail
   - icon: brands/github
     url: https://github.com/Phy-uiseok
-  # - icon: academicons/google-scholar
-  #   url: https://scholar.google.com/citations?user=XXXX
-  # - icon: academicons/orcid
-  #   url: https://orcid.org/0000-0000-0000-0000
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=4i7CzyEAAAAJ
+    label: Google Scholar
 
 interests:
   - Real-time spin and orbital dynamics
