@@ -61,3 +61,44 @@ collections:
           - { name: arxiv, label: arXiv ID, widget: string, required: false }
       - { name: recommended_by, label: Recommended by, widget: string, default: "AI-curated weekly digest", required: false }
       - { name: body, label: Body, widget: markdown }
+
+  # ── Study notes: content/study-notes/<track>/<slug>/index.md ──
+  - name: notes-open-systems
+    label: Study Notes — Open Systems
+    label_singular: Open-systems note
+    folder: content/study-notes/open-systems
+    path: "{{slug}}/index"
+    extension: md
+    format: yaml-frontmatter
+    create: true
+    sortable_fields: [unit, date, title]
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Date, widget: datetime, format: "YYYY-MM-DD", time_format: false }
+      - { name: draft, label: "Draft (hidden from site)", widget: boolean, default: true }
+      - { name: track, label: Track, widget: select, options: [open-systems, condensed-matter] }
+      - { name: unit, label: Curriculum unit, widget: number, value_type: int, required: false }
+      - { name: summary, label: Summary, widget: text }
+      - { name: tags, label: Tags, widget: list, required: false }
+      - { name: readings, label: Readings, widget: list, required: false }
+      - { name: body, label: Body, widget: markdown }
+
+  - name: notes-condensed-matter
+    label: Study Notes — Condensed Matter
+    label_singular: Condensed-matter note
+    folder: content/study-notes/condensed-matter
+    path: "{{slug}}/index"
+    extension: md
+    format: yaml-frontmatter
+    create: true
+    sortable_fields: [unit, date, title]
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Date, widget: datetime, format: "YYYY-MM-DD", time_format: false }
+      - { name: draft, label: "Draft (hidden from site)", widget: boolean, default: true }
+      - { name: track, label: Track, widget: select, options: [open-systems, condensed-matter] }
+      - { name: unit, label: Curriculum unit, widget: number, value_type: int, required: false }
+      - { name: summary, label: Summary, widget: text }
+      - { name: tags, label: Tags, widget: list, required: false }
+      - { name: readings, label: Readings, widget: list, required: false }
+      - { name: body, label: Body, widget: markdown }
