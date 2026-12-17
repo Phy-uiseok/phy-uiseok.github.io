@@ -1,6 +1,8 @@
 ---
+roundup: 2026-12-17-density-matrix
 title: "Ladder Resummations and Time-Linear Green's Functions for Two-Body Loss and Gain in Open Quantum Systems"
 date: 2026-12-17
+draft: false
 summary: "Diagrammatic Lindblad perturbation theory on the Keldysh contour, with ladder resummations of two-body loss and gain propagated through time-linear G1–G2 and real-time Dyson schemes."
 tags: [Lindblad, Keldysh, G1-G2, GW, T-matrix, open quantum system]
 paper:

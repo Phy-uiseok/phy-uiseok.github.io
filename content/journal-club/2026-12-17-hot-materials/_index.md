@@ -1,9 +1,8 @@
 ---
 title: "Hot Materials Roundup — Week of Dec 17, 2026"
 date: 2026-12-17
-draft: &publish_hold false
-cascade:
-  - draft: *publish_hold
+draft: false
+series: hot-materials
 summary: "Altermagnets dominate the week — from octupole control and topology to superconducting vortices — while the gap structure of kagome CsV3Sb5 sees two sharp new probes."
 tags: [roundup, hot-materials]
 ---

@@ -1,6 +1,8 @@
 ---
+roundup: 2026-12-17-hot-materials
 title: "Ultrafast Light-Induced Multipole Currents"
 date: 2026-12-17
+draft: false
 summary: "Time-dependent tight-binding simulations predict light-driven electric-quadrupole and magnetic-octupole currents whose dependence on pulse polarization fingerprints the transported multipole."
 tags: [ultrafast, multipole currents, altermagnet, TMD, time-dependent tight-binding]
 paper:

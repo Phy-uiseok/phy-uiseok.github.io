@@ -1,6 +1,8 @@
 ---
+roundup: 2026-12-17-density-matrix
 title: "Steady state of bias-driven correlated altermagnets"
 date: 2026-12-17
+draft: false
 summary: "Nonequilibrium DMFT shows that correlations enhance d-wave altermagnetic spin splitting, which raises the bias-driven steady-state current until heating triggers a hysteretic breakdown of magnetic order."
 tags: [altermagnet, nonequilibrium DMFT, steady state, open quantum system, Hubbard model]
 paper:

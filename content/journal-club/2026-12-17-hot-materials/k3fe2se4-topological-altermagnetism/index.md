@@ -1,6 +1,8 @@
 ---
+roundup: 2026-12-17-hot-materials
 title: "Topological altermagnetism in K3Fe2Se4"
 date: 2026-12-17
+draft: false
 summary: "Ab initio calculations show that block-type antiferromagnetic K3Fe2Se4 combines altermagnetic spin splitting with a quantized spin-resolved Zak phase and spin-polarized edge states."
 tags: [altermagnet, topology, Zak phase, edge states, K3Fe2Se4]
 paper:

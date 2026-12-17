@@ -1,0 +1,63 @@
+# Sveltia CMS configuration — https://github.com/sveltia/sveltia-cms
+# Sign in on /admin with "Sign In with Token" using a fine-grained GitHub token
+# limited to this repository (Contents: Read and write).
+
+backend:
+  name: github
+  repo: Phy-uiseok/phy-uiseok.github.io
+  branch: main
+
+site_url: https://phy-uiseok.github.io
+media_folder: static/uploads
+public_folder: /uploads
+
+collections:
+  # ── Weekly roundups: content/journal-club/<date-series>/_index.md ──
+  - name: roundups
+    label: Journal Club — Roundups
+    label_singular: Roundup
+    folder: content/journal-club
+    path: "{{slug}}/_index"
+    extension: md
+    format: yaml-frontmatter
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{series}}"
+    sortable_fields: [date, title]
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Date, widget: datetime, format: "YYYY-MM-DD", time_format: false }
+      - { name: draft, label: "Draft (hidden from site)", widget: boolean, default: true }
+      - { name: series, label: Series, widget: select, options: [hot-materials, density-matrix], required: false }
+      - { name: summary, label: Summary, widget: text }
+      - { name: tags, label: Tags, widget: list, default: [roundup] }
+      - { name: body, label: Body, widget: markdown }
+
+  # ── Paper notes under a roundup: content/journal-club/<roundup>/<paper>/index.md ──
+  - name: notes
+    label: Journal Club — Paper notes
+    label_singular: Paper note
+    folder: content/journal-club
+    path: "{{fields.roundup}}/{{slug}}/index"
+    extension: md
+    format: yaml-frontmatter
+    create: true
+    sortable_fields: [date, title]
+    fields:
+      - { name: roundup, label: "Roundup folder (e.g. 2026-12-17-hot-materials)", widget: string, required: false }
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Date, widget: datetime, format: "YYYY-MM-DD", time_format: false }
+      - { name: draft, label: "Draft (hidden from site)", widget: boolean, default: true }
+      - { name: summary, label: Summary, widget: text }
+      - { name: tags, label: Tags, widget: list, required: false }
+      - name: paper
+        label: Paper
+        widget: object
+        fields:
+          - { name: title, label: Title, widget: string }
+          - { name: authors, label: Authors, widget: string }
+          - { name: venue, label: Venue, widget: string, required: false }
+          - { name: year, label: Year, widget: string, required: false }
+          - { name: doi, label: DOI, widget: string, required: false }
+          - { name: arxiv, label: arXiv ID, widget: string, required: false }
+      - { name: recommended_by, label: Recommended by, widget: string, default: "AI-curated weekly digest", required: false }
+      - { name: body, label: Body, widget: markdown }

@@ -16,18 +16,15 @@ content/journal-club/<YYYY-MM-DD>-<series>/          # one roundup per digest ru
 - `<paper-slug>`: lowercase, hyphenated, ≤ 6 words from the title (e.g. `kv2se2o-spin-splitting-arpes`).
 - If the directory already exists, do not overwrite it; append `-2` to the directory name.
 
-## Draft switch (exactly one line controls publication)
+## Draft flags (owner publishes from the web editor)
 
-Roundup `_index.md` front matter must contain these lines verbatim:
+Every file written by a scheduled run must start as a draft:
 
-```yaml
-draft: &publish_hold true
-cascade:
-  - draft: *publish_hold
-```
+- Roundup `_index.md`: `draft: true` and `series: <series>`.
+- Each paper post: `draft: true` and `roundup: <YYYY-MM-DD>-<series>` (the folder name of its roundup).
 
-The owner publishes the roundup **and** all its paper posts by changing `true` → `false` on the first line.
-Paper posts must **not** contain their own `draft:` key.
+Do **not** use YAML anchors or `cascade` for drafts. The owner publishes each page by unticking
+"Draft" at https://phy-uiseok.github.io/admin/ (Sveltia CMS), or by setting `draft: false` on GitHub.
 
 ## Roundup `_index.md`
 
@@ -35,9 +32,8 @@ Paper posts must **not** contain their own `draft:` key.
 ---
 title: "Hot Materials Roundup — Week of Dec 21, 2026"      # or "Density-Matrix & Open Systems Roundup — Week of …"
 date: 2026-12-21
-draft: &publish_hold true
-cascade:
-  - draft: *publish_hold
+draft: true
+series: hot-materials                                      # or density-matrix
 summary: "<one sentence, ≤ 30 words>"
 tags: [roundup, hot-materials]                             # or [roundup, density-matrix]
 ---
@@ -57,8 +53,10 @@ Body (English):
 
 ```yaml
 ---
+roundup: 2026-12-21-hot-materials                          # folder name of the parent roundup
 title: "<paper title>"
 date: 2026-12-21
+draft: true
 summary: "<one sentence, own words>"
 tags: [<material or method tags>]
 paper:
@@ -92,4 +90,4 @@ Body (English):
 
 - Commit message: `Journal Club draft: <series> <YYYY-MM-DD>`
 - Author: `Uiseok Jeong <Phy-uiseok@users.noreply.github.com>`
-- Push to `main`. The site rebuild skips drafts, so nothing becomes public until the owner flips the switch.
+- Push to `main`. The site rebuild skips drafts, so nothing becomes public until the owner unticks Draft.

@@ -1,6 +1,8 @@
 ---
+roundup: 2026-12-17-hot-materials
 title: "Current Induced Magnetic Octupole in Centrosymmetric Altermagnets"
 date: 2026-12-17
+draft: false
 summary: "A band-geometric formula for the spin octupole of a Bloch electron, used to predict nonlinear current-driven octupole generation in V2Te2O and CrSb."
 tags: [altermagnet, magnetic octupole, nonlinear response, band geometry, V2Te2O, CrSb]
 paper:
