@@ -106,7 +106,7 @@ hugoblox:
     style: minimal # minimal | columns | centered
     language_switcher: false
     # Custom footer text (HTML supported)
-    text: ""
+    text: '<a href="/admin/" rel="nofollow" style="opacity:.6;font-size:.8em">✎ Edit site</a>'
 
   # ────────────────────────────────────────────────────────────────────────────
   # COPYRIGHT
