@@ -1,0 +1,4 @@
+# Profile photo shown on the home page (and author cards).
+# Edit from /admin -> "Site — Profile photo", or set a path under static/uploads/.
+# Leave empty to show no photo.
+photo: ""

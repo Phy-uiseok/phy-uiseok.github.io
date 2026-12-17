@@ -27,3 +27,7 @@ mounts:
     target: layouts
   - source: assets
     target: assets
+  # CMS uploads (static/uploads) are also exposed as assets/uploads so that
+  # images chosen in the CMS, e.g. the profile photo, can be processed by Hugo.
+  - source: static/uploads
+    target: assets/uploads

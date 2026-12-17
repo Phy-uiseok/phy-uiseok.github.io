@@ -102,3 +102,19 @@ collections:
       - { name: tags, label: Tags, widget: list, required: false }
       - { name: readings, label: Readings, widget: list, required: false }
       - { name: body, label: Body, widget: markdown }
+
+  # ── Site settings: profile photo on the home page (data/profile.yaml) ──
+  - name: site
+    label: Site settings
+    files:
+      - name: profile-photo
+        label: Profile photo
+        file: data/profile.yaml
+        format: yaml
+        fields:
+          - name: photo
+            label: "Profile photo (square image works best; shown as a circle)"
+            widget: image
+            required: false
+            media_folder: /static/uploads/profile
+            public_folder: /uploads/profile
