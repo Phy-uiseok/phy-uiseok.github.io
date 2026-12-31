@@ -12,7 +12,8 @@ content/journal-club/<YYYY-MM-DD>-<series>/          # one roundup per digest ru
 ```
 
 - `<YYYY-MM-DD>`: the run date (Asia/Seoul).
-- `<series>`: `hot-materials` (Monday digest) or `density-matrix` (Wednesday digest).
+- `<series>`: `hot-materials` (Monday digest), `density-matrix` (Wednesday digest), or `rt-tddft` (Friday digest:
+  materials and phenomena in light–matter interaction studied with real-time TDDFT).
 - `<paper-slug>`: lowercase, hyphenated, ≤ 6 words from the title (e.g. `kv2se2o-spin-splitting-arpes`).
 - If the directory already exists, do not overwrite it; append `-2` to the directory name.
 
@@ -30,19 +31,19 @@ Do **not** use YAML anchors or `cascade` for drafts. The owner publishes each pa
 
 ```yaml
 ---
-title: "Hot Materials Roundup — Week of Dec 21, 2026"      # or "Density-Matrix & Open Systems Roundup — Week of …"
+title: "Hot Materials Roundup — Week of Dec 21, 2026"      # or "Density-Matrix & Open Systems Roundup — Week of …", "Real-Time TDDFT & Light–Matter Roundup — Week of …"
 date: 2026-12-21
 draft: true
-series: hot-materials                                      # or density-matrix
+series: hot-materials                                      # or density-matrix, rt-tddft
 summary: "<one sentence, ≤ 30 words>"
-tags: [roundup, hot-materials]                             # or [roundup, density-matrix]
+tags: [roundup, hot-materials]                             # or [roundup, density-matrix], [roundup, rt-tddft]
 ---
 ```
 
 Body (English):
 1. One-paragraph overview of the week (2–4 sentences, own words).
 2. `## Highlights` — for hot-materials: the materials ranking (3–5 bullets, one line each);
-   for density-matrix: 2–3 trend bullets.
+   for density-matrix and rt-tddft: 2–3 trend bullets.
 3. `## Papers` — every verified paper as one bullet:
    `**Title** — Authors (first author et al.), *Journal or arXiv:ID* (date). One-sentence summary. [link](https://doi.org/… or https://arxiv.org/abs/…)`
    For ★★★ papers, append ` → [notes](<paper-slug>/)`.
